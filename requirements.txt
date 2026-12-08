@@ -1,0 +1,32 @@
+# Ambiente do experimento — versões exatas do que foi efetivamente executado.
+# Python 3.14.3 (macOS arm64). Recriar com:
+#   python3 -m venv .venv
+#   .venv/bin/python -m pip install -r requirements.txt
+#
+# Diretas: scikit-learn, numpy, scipy (execução do experimento);
+#          pyarrow, pandas (leitura do features.csv e do cache de descritores);
+#          matplotlib (geração da figura, em figura_curva.py);
+#          pytest (testes).
+# As demais são dependências transitivas, fixadas para reprodutibilidade.
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.63.0
+iniconfig==2.3.0
+joblib==1.5.3
+kiwisolver==1.5.0
+matplotlib==3.11.1
+narwhals==2.24.0
+numpy==2.5.2
+packaging==26.3
+pandas==3.0.5
+pillow==12.3.0
+pluggy==1.6.0
+pyarrow==25.0.1
+Pygments==2.21.0
+pyparsing==3.3.2
+pytest==9.1.1
+python-dateutil==2.9.0.post0
+scikit-learn==1.9.0
+scipy==1.18.0
+six==1.17.0
+threadpoolctl==3.6.0
